@@ -15,7 +15,7 @@
 module RFC822
   module Patterns
     def self.compile(string)
-      Regexp.new string, nil, 'n'
+      Regexp.new string, Regexp::NOENCODING
     end
 
     QTEXT     = compile "[^\\x0d\\x22\\x5c\\x80-\\xff]"
